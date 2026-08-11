@@ -1,39 +1,94 @@
-# Olá, eu sou o Kauã 👋
+# Olá, eu sou o Kauã! 👋
 
-Sou estudante de Engenharia de Software em busca da minha primeira oportunidade na área de tecnologia, com foco em desenvolvimento backend e construção de sistemas.
+🎓 Estudante de **Engenharia de Software** e em formação na área de tecnologia, com interesse em **desenvolvimento backend, Cloud Computing e construção de sistemas**.
+
+Atualmente, estou ampliando meus conhecimentos por meio da faculdade e do programa **AWS re/Start da Generation**, desenvolvendo uma base em programação, infraestrutura em nuvem e boas práticas de tecnologia.
 
 ---
 
 ## 💡 Sobre mim
 
-- 🎯 Buscando minha primeira experiência como desenvolvedor (estágio/jovem aprendiz)
-- 🎓 Cursando Engenharia de Software
-- 📚 Estudando desenvolvimento com foco em Python e MySQL
-- 🚀 Em constante evolução através de projetos práticos
+* 🎓 Estudante de Engenharia de Software
+* ☁️ Participante do programa **AWS re/Start da Generation**
+* 💻 Estudando desenvolvimento backend
+* 🚀 Buscando minha primeira oportunidade profissional na área de tecnologia
+* 📚 Gosto de aprender através de projetos práticos e desafios
 
 ---
 
-## 🛠️ Tecnologias que estou estudando
+## 🛠️ Tecnologias e conhecimentos
 
-- Python
-- Git e GitHub
-- HTML e CSS
-- MySQL
+### 💻 Desenvolvimento
+
+* **Python**
+* **Java**
+* **SQL / MySQL**
+* HTML e CSS
+* Git e GitHub
+* Programação Orientada a Objetos
+
+### ☁️ Cloud Computing
+
+* **Amazon Web Services (AWS)**
+* Fundamentos de Cloud Computing
+* **EC2**
+* **IAM**
+* **S3**
+* **VPC**
+* **Security Groups**
+* Linux
+* Gerenciamento de usuários e permissões
+* SSH
+* Conceitos de infraestrutura em nuvem
+
+### 📐 Engenharia de Software
+
+* **UML**
+* Modelagem de sistemas
+* Programação Orientada a Objetos
+* Banco de dados e modelagem
+* Git e controle de versão
+* Desenvolvimento baseado em projetos
 
 ---
 
-## 📂 Projeto em desenvolvimento
+## 📂 Projeto
 
-- 🚗 **LocaDaro (Sistema de Locação de Carros)**  
-  Sistema em desenvolvimento com foco em gerenciamento de veículos, clientes e locações.
+### 🚗 Locadora de Carros
 
-  📌 O projeto permite organizar e controlar informações de forma simples, simulando um sistema real de uma locadora.
+Sistema desenvolvido em **Python** para simular o gerenciamento de uma locadora de veículos.
+
+O projeto trabalha com:
+
+* Cadastro de veículos
+* Cadastro de clientes
+* Controle de locações
+* Banco de dados MySQL
+* Operações CRUD
+* Organização e modelagem de dados
+* Programação Orientada a Objetos
+
+O projeto está sendo desenvolvido como forma de aplicar conhecimentos de **programação, banco de dados e engenharia de software** em um sistema prático.
 
 ---
 
 ## 🎯 Objetivo
 
-Conquistar minha primeira oportunidade na área de tecnologia, atuando como desenvolvedor backend, aplicando meus conhecimentos em projetos reais e evoluindo profissionalmente.
+Conquistar minha primeira oportunidade profissional na área de tecnologia, com interesse principalmente em **desenvolvimento backend e Cloud Computing**.
+
+Busco aplicar meus conhecimentos em projetos reais, aprender com profissionais da área e continuar evoluindo tecnicamente.
+
+---
+
+## 📚 Atualmente estudando
+
+* ☁️ **AWS e Cloud Computing** — AWS re/Start da Generation
+* ☕ **Java** — Engenharia de Software
+* 📐 **UML e modelagem de sistemas**
+* 🐍 **Python**
+* 🗄️ **SQL e MySQL**
+* 🐧 **Linux**
+* 🔧 **Git e GitHub**
 
 ---
 
