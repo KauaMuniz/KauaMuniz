@@ -1,102 +1,105 @@
 # Olá, eu sou o Kauã! 👋
 
-🎓 Estudante de **Engenharia de Software** e em formação na área de tecnologia, com interesse em **desenvolvimento backend, Cloud Computing e construção de sistemas**.
+🎓 Estudante de **Engenharia de Software** | 💻 Tecnologia | ☁️ Cloud Computing
 
-Atualmente, estou ampliando meus conhecimentos por meio da faculdade e do programa **AWS re/Start da Generation**, desenvolvendo uma base em programação, infraestrutura em nuvem e boas práticas de tecnologia.
+Sou estudante de Engenharia de Software e profissional em início de carreira na área de tecnologia. Atualmente, trabalho no **iFood**, na área de **Risk Core Operations**, onde tenho a oportunidade de conhecer de perto o ambiente tecnológico e operacional de uma das maiores empresas de tecnologia do Brasil.
+
+Tenho interesse em desenvolvimento backend, Cloud Computing, bancos de dados e engenharia de software. Gosto de aprender na prática, desenvolver projetos e explorar tecnologias que ajudam a construir soluções eficientes e escaláveis.
 
 ---
 
 ## 💡 Sobre mim
 
-* 🎓 Estudante de Engenharia de Software
-* ☁️ Participante do programa **AWS re/Start da Generation**
-* 💻 Estudando desenvolvimento backend
-* 🚀 Buscando minha primeira oportunidade profissional na área de tecnologia
-* 📚 Gosto de aprender através de projetos práticos e desafios
+- 🎓 Graduando em Engenharia de Software pela UMC.
+- 💼 Jovem Aprendiz no **iFood — Risk Core Operations**.
+- ☁️ Formado pelo programa **AWS re/Start — Generation Brasil**.
+- 💻 Interesse em desenvolvimento backend e infraestrutura em nuvem.
+- 🗄️ Interesse em bancos de dados, SQL e análise de dados.
+- 🚀 Aprendizado contínuo por meio de projetos e experiências práticas.
 
 ---
 
 ## 🛠️ Tecnologias e conhecimentos
 
 ### 💻 Desenvolvimento
+- Python
+- Java
+- Programação Orientada a Objetos (POO)
+- SQL
+- MySQL e MariaDB
+- HTML e CSS
+- Git e GitHub
 
-* **Python**
-* **Java**
-* **SQL / MySQL**
-* HTML e CSS
-* Git e GitHub
-* Programação Orientada a Objetos
+### ☁️ Cloud Computing — AWS
+- Amazon EC2
+- Amazon S3
+- AWS IAM
+- Amazon VPC
+- Security Groups
+- Linux
+- SSH
+- Gerenciamento de usuários e permissões
+- Fundamentos de infraestrutura em nuvem
 
-### ☁️ Cloud Computing
-
-* **Amazon Web Services (AWS)**
-* Fundamentos de Cloud Computing
-* **EC2**
-* **IAM**
-* **S3**
-* **VPC**
-* **Security Groups**
-* Linux
-* Gerenciamento de usuários e permissões
-* SSH
-* Conceitos de infraestrutura em nuvem
+### 🗄️ Dados e Banco de Dados
+- Modelagem de dados
+- Consultas SQL
+- Operações CRUD
+- Relacionamentos entre tabelas
+- MySQL e MariaDB
 
 ### 📐 Engenharia de Software
-
-* **UML**
-* Modelagem de sistemas
-* Programação Orientada a Objetos
-* Banco de dados e modelagem
-* Git e controle de versão
-* Desenvolvimento baseado em projetos
+- UML e modelagem de sistemas
+- Programação Orientada a Objetos
+- Levantamento de requisitos
+- Metodologias ágeis
+- Git e controle de versão
 
 ---
 
-## 📂 Projeto
+## 📂 Projetos
 
-### 🚗 Locadora de Carros
+### 🚗 Sistema de Locadora de Veículos
 
-Sistema desenvolvido em **Python** para simular o gerenciamento de uma locadora de veículos.
+Sistema desenvolvido em Python com foco no gerenciamento de uma locadora de veículos.
 
-O projeto trabalha com:
+**Principais funcionalidades e conceitos:**
+- Cadastro e gerenciamento de veículos.
+- Cadastro de clientes.
+- Controle de locações.
+- Operações CRUD.
+- Integração com banco de dados MySQL.
+- Organização e modelagem de dados.
+- Aplicação de conceitos de Programação Orientada a Objetos.
 
-* Cadastro de veículos
-* Cadastro de clientes
-* Controle de locações
-* Banco de dados MySQL
-* Operações CRUD
-* Organização e modelagem de dados
-* Programação Orientada a Objetos
-
-O projeto está sendo desenvolvido como forma de aplicar conhecimentos de **programação, banco de dados e engenharia de software** em um sistema prático.
-
----
-
-## 🎯 Objetivo
-
-Conquistar minha primeira oportunidade profissional na área de tecnologia, com interesse principalmente em **desenvolvimento backend e Cloud Computing**.
-
-Busco aplicar meus conhecimentos em projetos reais, aprender com profissionais da área e continuar evoluindo tecnicamente.
+O projeto tem como objetivo aplicar conceitos de desenvolvimento de software e banco de dados em um cenário prático.
 
 ---
 
 ## 📚 Atualmente estudando
 
-* ☁️ **AWS e Cloud Computing** — AWS re/Start da Generation
-* ☕ **Java** — Engenharia de Software
-* 📐 **UML e modelagem de sistemas**
-* 🐍 **Python**
-* 🗄️ **SQL e MySQL**
-* 🐧 **Linux**
-* 🔧 **Git e GitHub**
+- ☕ Java e Programação Orientada a Objetos.
+- 🗄️ SQL e aprofundamento em bancos de dados.
+- ☁️ AWS e arquitetura de soluções em nuvem.
+- 🐍 Python.
+- 🐧 Linux.
+- 📐 Engenharia de Software e modelagem de sistemas.
 
 ---
 
-## 📫 Contato
+## 🎯 Objetivos profissionais
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Kauã-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/kaua-muniz/)
+Continuar evoluindo na área de tecnologia, aprofundando meus conhecimentos em desenvolvimento backend, Cloud Computing e engenharia de software.
 
-[![Outlook](https://img.shields.io/badge/Outlook-Contato-blue?style=for-the-badge&logo=microsoft-outlook&logoColor=white)](mailto:kaua.bmuniz@outlook.com)
+Tenho interesse em participar de projetos desafiadores, desenvolver soluções práticas e construir uma carreira sólida no setor de tecnologia.
+
+---
+
+## 📫 Entre em contato
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Kau%C3%A3%20Muniz-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/kaua-muniz/)
+
+[![Outlook](https://img.shields.io/badge/Email-Outlook-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white)](mailto:kaua.bmuniz@outlook.com)
 
 ---
 
